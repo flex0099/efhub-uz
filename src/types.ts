@@ -51,5 +51,6 @@ export interface Player {
   playingStyle: PlayingStyle;
   color: string;
   initials: string;
+  image?: string;
   stats: PlayerStats;
 }

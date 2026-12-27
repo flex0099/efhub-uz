@@ -14,6 +14,7 @@ import type { Player } from "./types";
 import { CountUp } from "./components/ui/CountUp";
 import { GradientText } from "./components/ui/GradientText";
 import { LenisProvider } from "./hooks/useLenis";
+import { ManagerGrid } from "./components/players/ManagerGrid";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -215,6 +216,7 @@ function AppContent() {
               ) : (
                 <div className="empty-state"><span>⌕</span><h3>No players found</h3><p>Try a different search or clear some filters.</p><button onClick={() => setFilters({ query: "", position: "All", cardType: "All", playingStyle: "All", minRating: 0, maxRating: 98 })}>Clear filters</button></div>
               )}
+              <ManagerGrid />
             </section>
           </>
         ) : (

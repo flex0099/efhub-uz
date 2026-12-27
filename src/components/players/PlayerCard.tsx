@@ -46,7 +46,11 @@ export function PlayerCard({
       </div>
       <div className="player-art">
         <div className="player-halo" />
-        <span className="player-initials">{player.initials}</span>
+        {player.image ? (
+          <img className="player-face" src={player.image} alt={player.name} loading="lazy" />
+        ) : (
+          <span className="player-initials">{player.initials}</span>
+        )}
         <span className="player-position">{player.position}</span>
         <div className="rating-block">
           <GradientText className="player-rating"><CountUp value={player.rating} /></GradientText>
